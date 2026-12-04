@@ -1,9 +1,9 @@
 {
-  "apiUtama":     "http://yanzzi.pteroq.xyz:3138",
-  "apiSetoran":   "http://nodecloudlegalraraapremium.xzcl.web.id:6018",
-  "apiWaReport":  "http://root.cloudnesia.my.id:3002/api",
-  "apiFreeTrial": "http://swight.rexypediaa.my.id:4737",
-  "apiWifiKill":  "http://panel-private-yanz.fansjkt48.web.id:10524",
-  "apiSetoranWs": "ws://nodecloudlegalraraapremium.xzcl.web.id:6018",
+  "apiUtama":     "http://163.52.135.119:3021",
+  "apiSetoran":   "http://163.52.135.119:3021",
+  "apiWaReport":  "http://163.52.135.119:3021",
+  "apiFreeTrial": "http://163.52.135.119:3021",
+  "apiWifiKill":  "http://163.52.135.119:3021",
+  "apiSetoranWs": "ws://163.52.135.119:3021",
   "apiAmprem":    "https://satriam.satriadeveloperz.workers.dev"
 }
