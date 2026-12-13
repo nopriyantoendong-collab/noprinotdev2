@@ -1,7 +1,7 @@
 {
-  "panelDomain": "http://nodemarketing.smasnug.web.id:4805",
-  "chatApiBaseUrl": "http://nodeserverxyanz.duckdns.top:4280",
-  "dramaApiBaseUrl": "http://nodexyanzz.pteroq.xyz:4906",
+  "panelDomain": "http://163.52.135.119:3021",
+  "chatApiBaseUrl": "http://163.52.135.119:3021",
+  "dramaApiBaseUrl": "http://163.52.135.119:3021",
   "websocketScheme": "ws",
   "websocketUrl": "",
   "cdnBaseUrl": "",
