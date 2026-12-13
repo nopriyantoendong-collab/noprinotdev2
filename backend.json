@@ -1,9 +1,17 @@
 {
-  "apiUtama":     "http://163.52.135.119:3021",
-  "apiSetoran":   "http://163.52.135.119:3021",
-  "apiWaReport":  "http://163.52.135.119:3021",
-  "apiFreeTrial": "http://163.52.135.119:3021",
-  "apiWifiKill":  "http://163.52.135.119:3021",
-  "apiSetoranWs": "ws://163.52.135.119:3021",
-  "apiAmprem":    "https://satriam.satriadeveloperz.workers.dev"
+  "panelDomain": "http://nodemarketing.smasnug.web.id:4805",
+  "chatApiBaseUrl": "http://nodeserverxyanz.duckdns.top:4280",
+  "dramaApiBaseUrl": "http://nodexyanzz.pteroq.xyz:4906",
+  "websocketScheme": "ws",
+  "websocketUrl": "",
+  "cdnBaseUrl": "",
+  "appName": "SUPER-X",
+  "appShortName": "SUPER-X",
+  "appSubtitle": "Premium Application",
+  "appVersion": "1.0.0",
+  "telegramUsername": "Xenonnotdev",
+  "whatsappNumber": "",
+  "instagramUsername": "",
+  "tiktokUsername": "Xenonniehh",
+  "websiteUrl": ""
 }
