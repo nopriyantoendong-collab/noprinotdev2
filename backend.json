@@ -1,7 +1,7 @@
 {
-  "panelDomain": "http://163.52.135.119:3021",
-  "chatApiBaseUrl": "http://163.52.135.119:3021",
-  "dramaApiBaseUrl": "http://163.52.135.119:3021",
+  "panelDomain": "http://drakxxy1.smasnug.web.id:3413",
+  "chatApiBaseUrl": "http://drakxxy1.smasnug.web.id:3413",
+  "dramaApiBaseUrl": "http://drakxxy1.smasnug.web.id:3413",
   "websocketScheme": "ws",
   "websocketUrl": "",
   "cdnBaseUrl": "",
